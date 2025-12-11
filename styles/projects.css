@@ -1,0 +1,102 @@
+/* ===== PAGE HEADER ===== */
+.projects-header {
+  text-align: center;
+  margin-top: 4rem;
+  margin-bottom: 3rem;
+}
+
+.page-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ===== GRID ===== */
+.projects-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding-bottom: 4rem;
+}
+
+/* ===== PROJECT CARD ===== */
+.project-card {
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Placeholder image area */
+.project-image {
+  background: var(--accent-soft);
+  height: 180px;
+  border-radius: 10px;
+  margin-bottom: 1.2rem;
+}
+
+.project-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-info p {
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+}
+
+/* ===== BUTTONS ===== */
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-btn {
+  padding: 0.7rem 1.2rem;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.project-btn:hover {
+  transform: translateY(-3px);
+}
+
+.project-btn.outline {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.project-btn.outline:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .page-title {
+    font-size: 2.2rem;
+  }
+}
